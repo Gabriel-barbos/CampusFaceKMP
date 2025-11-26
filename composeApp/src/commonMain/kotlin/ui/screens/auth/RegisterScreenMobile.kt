@@ -218,7 +218,7 @@ fun RegisterScreenMobile(navigator: Navigator) {
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
                     )
 
-                    
+
 
                     // Register Button
                     Button(
